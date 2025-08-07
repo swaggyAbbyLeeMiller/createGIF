@@ -2,7 +2,7 @@ import imageio
 from PIL import Image
 import numpy as np
 
-filenames = ['randallBoggs1.png', 'randallBoggs2.png']
+filenames = ['yesa4.png', 'yesa3.png']
 images = []
 
 
@@ -14,4 +14,4 @@ for filename in filenames:
     img_resized = img.resize(ref_size)
     images.append(np.array(img_resized))
 
-imageio.mimsave('randall.gif', images, duration=0.5, loop=0)
+imageio.mimsave('yesa1.gif', images, duration= 0.5, loop=0)
